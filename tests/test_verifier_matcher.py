@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import verify_routing as vr
 
-SELF = "https://raw.githubusercontent.com/johnnyliat/shadowrocket-lazy-dns-split/main/"
+SELF = "https://raw.githubusercontent.com/xmlhz/shadowrocket-lazy-dns-split/main/"
 
 GENERAL = """[General]
 dns-server = {dns}

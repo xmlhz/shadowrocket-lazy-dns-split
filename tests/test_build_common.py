@@ -141,7 +141,7 @@ class TestAtomicWriteText(unittest.TestCase):
 class TestRulesetPolicyOverride(unittest.TestCase):
     UPSTREAM = ("https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/"
                 "main/Rules/Shadowrocket/SteamCN/SteamCN.list")
-    MIRROR = ("https://raw.githubusercontent.com/johnnyliat/"
+    MIRROR = ("https://raw.githubusercontent.com/xmlhz/"
               "shadowrocket-lazy-dns-split/main/rules/SteamCN.list")
 
     def test_steamcn_rewritten_to_direct(self):
