@@ -20,11 +20,11 @@
   "products": {
     "lazy-dns-ad.conf": {
       "lines": 59529,
-      "sha256": "f74872dd8ab2d8bde27a32c52b225cf20ac5e462ab041e59e48a0cc037e7c4a6"
+      "sha256": "38472e81ad839a596393fca7cf47c676a0981f01a8d7e3051a2dc5d6a5a74e07"
     },
     "lazy-dns.conf": {
       "lines": 410,
-      "sha256": "b4b0f6e1394feeaa0477ffef69490cfd7b8aec6cc8e6ba65395f37c7106346a4"
+      "sha256": "8da20ef9515b66181e945a2e8649e23e0856d7aa7dce7c468e44414073ca1823"
     }
   },
   "rules": {
@@ -180,7 +180,7 @@
   "scripts": {
     "build_common.py": {
       "lines": 542,
-      "sha256": "ccfb672cc08f0c76f66c80f6ac83f1f5e572670e2acab69dfecc8d227a469342"
+      "sha256": "4e3290054560ab242f59109ce9ead24c9b05c548a281d4c5732f3e26f2e3630f"
     },
     "build_manifest.py": {
       "lines": 88,
@@ -188,7 +188,7 @@
     },
     "check_no_resolve.py": {
       "lines": 133,
-      "sha256": "b3c23600ed1c301a16aa63f0a3600f458ed959d238d73d69754866a904ce8299"
+      "sha256": "b18a975b914e2c0580ae27c8d74c5e0f6059022f22aca4b2caf0e9f170159fcb"
     },
     "compile_supplement.py": {
       "lines": 1124,
@@ -208,13 +208,13 @@
     },
     "verify_routing.py": {
       "lines": 678,
-      "sha256": "c568646b93391123fe50e0911a60647135d3efd40868ff198a5be5b108ffa6d3"
+      "sha256": "f31b5b82a277a684deb9464ac2046556d9a88ed99380946345a7393df45e9fa8"
     }
   },
   "tests": {
     "test_build_common.py": {
       "lines": 199,
-      "sha256": "09d5a2d05a1d5b93ec63ce9b820c6a6f1e968a65d8a1f15565792d0d3ce990b9"
+      "sha256": "766a00d44f95786517fdee79a61b90c4e5d114f22b1be8567ef39246e59c0547"
     },
     "test_gfwlist.py": {
       "lines": 54,
@@ -238,7 +238,7 @@
     },
     "test_verifier_matcher.py": {
       "lines": 282,
-      "sha256": "bcd37e4380320947efb77d0e52bced72e6f6aa50b7e2cdc3021b5e1201fcc8b5"
+      "sha256": "35fa2ad5288894defd33f17b695f7e816dd06dd4a534851fe4a7a78fdb9d08ce"
     }
   },
   "version": 1,
