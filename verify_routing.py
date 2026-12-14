@@ -41,7 +41,7 @@ import os
 import re
 import sys
 
-SELF_PREFIX = "https://raw.githubusercontent.com/johnnyliat/shadowrocket-lazy-dns-split/main/"
+SELF_PREFIX = "https://raw.githubusercontent.com/xmlhz/shadowrocket-lazy-dns-split/main/"
 DUAL_DOH = "https://dns.alidns.com/dns-query,https://doh.pub/dns-query"
 FOREIGN_DOH = "https://cloudflare-dns.com/dns-query#proxy,https://dns.google/dns-query#proxy"
 RULES_DIR = "rules"

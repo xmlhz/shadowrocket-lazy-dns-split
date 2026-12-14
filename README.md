@@ -1,8 +1,8 @@
 <h1 align="center">Shadowrocket 懒人配置 · DNS 国内外分流</h1>
 
 <p align="center">
-  <a href="https://github.com/johnnyliat/shadowrocket-lazy-dns-split/actions/workflows/sync.yml"><img alt="每日同步" src="https://github.com/johnnyliat/shadowrocket-lazy-dns-split/actions/workflows/sync.yml/badge.svg"></a>
-  <a href="https://github.com/johnnyliat/shadowrocket-lazy-dns-split/actions/workflows/health.yml"><img alt="每周健康检查" src="https://github.com/johnnyliat/shadowrocket-lazy-dns-split/actions/workflows/health.yml/badge.svg"></a>
+  <a href="https://github.com/xmlhz/shadowrocket-lazy-dns-split/actions/workflows/sync.yml"><img alt="每日同步" src="https://github.com/xmlhz/shadowrocket-lazy-dns-split/actions/workflows/sync.yml/badge.svg"></a>
+  <a href="https://github.com/xmlhz/shadowrocket-lazy-dns-split/actions/workflows/health.yml"><img alt="每周健康检查" src="https://github.com/xmlhz/shadowrocket-lazy-dns-split/actions/workflows/health.yml/badge.svg"></a>
 </p>
 
 <p align="center">
@@ -42,13 +42,13 @@
 **基础版订阅地址：**
 
 ```text
-https://raw.githubusercontent.com/johnnyliat/shadowrocket-lazy-dns-split/main/lazy-dns.conf
+https://raw.githubusercontent.com/xmlhz/shadowrocket-lazy-dns-split/main/lazy-dns.conf
 ```
 
 **去广告版订阅地址：**
 
 ```text
-https://raw.githubusercontent.com/johnnyliat/shadowrocket-lazy-dns-split/main/lazy-dns-ad.conf
+https://raw.githubusercontent.com/xmlhz/shadowrocket-lazy-dns-split/main/lazy-dns-ad.conf
 ```
 
 ## 使用方法

@@ -37,7 +37,7 @@ def fail(msg):
 DUAL_DOH = "https://dns.alidns.com/dns-query,https://doh.pub/dns-query"
 FOREIGN_DOH = "https://cloudflare-dns.com/dns-query#proxy,https://dns.google/dns-query#proxy"
 
-SELF_BASE = "https://raw.githubusercontent.com/johnnyliat/shadowrocket-lazy-dns-split/main/"
+SELF_BASE = "https://raw.githubusercontent.com/xmlhz/shadowrocket-lazy-dns-split/main/"
 BASE = os.path.dirname(os.path.abspath(__file__))
 MIRRORS_FILE = os.path.join(BASE, "mirrors.txt")
 SUPPLEMENT_A_URL = SELF_BASE + "rules/SupplementA.list"
@@ -275,7 +275,7 @@ def load_custom_rules():
 # ---- 结构安检基线（2026-11-09 按线上成品实测值设定）----
 ALLOWED_SECTIONS = {"[General]", "[Proxy]", "[Proxy Group]", "[Rule]", "[Host]", "[URL Rewrite]", "[MITM]"}
 ALLOWED_RS_PREFIXES = (
-    "https://raw.githubusercontent.com/johnnyliat/shadowrocket-lazy-dns-split/",
+    "https://raw.githubusercontent.com/xmlhz/shadowrocket-lazy-dns-split/",
 )
 EXPECTED_HOST = {"*.apple.com = server:system", "*.icloud.com = server:system", "localhost = 127.0.0.1"}
 EXPECTED_MITM = {"hostname = *.google.cn"}

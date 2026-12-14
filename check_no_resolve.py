@@ -40,7 +40,7 @@ from build_common import fail, ip_rule_guard_status
 
 build_common.set_fail_prefix("CHECK FAILED")
 
-SELF_PREFIX = "https://raw.githubusercontent.com/johnnyliat/shadowrocket-lazy-dns-split/main/"
+SELF_PREFIX = "https://raw.githubusercontent.com/xmlhz/shadowrocket-lazy-dns-split/main/"
 RULESET = re.compile(r"^RULE-SET,(https://[^,]+),")
 
 
