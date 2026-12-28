@@ -19,44 +19,8 @@
 无变化。
 
 ### SupplementP
-变化：+36 / -0
-新增：
-- DOMAIN-SUFFIX,anntw.com
-- DOMAIN-SUFFIX,asiatimes.com
-- DOMAIN-SUFFIX,bunshun.jp
-- DOMAIN-SUFFIX,cdns.com.tw
-- DOMAIN-SUFFIX,chiangraitimes.com
-- DOMAIN-SUFFIX,chibanippo.co.jp
-- DOMAIN-SUFFIX,chugoku-np.co.jp
-- DOMAIN-SUFFIX,cnews.com.tw
-- DOMAIN-SUFFIX,diamond.jp
-- DOMAIN-SUFFIX,globalnewstv.com.tw
-- DOMAIN-SUFFIX,gunosy.com
-- DOMAIN-SUFFIX,hokkaido-np.co.jp
-- DOMAIN-SUFFIX,i-meihua.com
-- DOMAIN-SUFFIX,j-cast.com
-- DOMAIN-SUFFIX,jbpress.ismedia.jp
-- DOMAIN-SUFFIX,kanaloco.jp
-- DOMAIN-SUFFIX,kobe-np.co.jp
-- DOMAIN-SUFFIX,kyoto-np.co.jp
-- DOMAIN-SUFFIX,news.livedoor.com
-- DOMAIN-SUFFIX,news.ntv.co.jp
-- DOMAIN-SUFFIX,newsdig.tbs.co.jp
-- DOMAIN-SUFFIX,newspicks.com
-- DOMAIN-SUFFIX,nifty.com
-- DOMAIN-SUFFIX,nishinippon.co.jp
-- DOMAIN-SUFFIX,okinawatimes.co.jp
-- DOMAIN-SUFFIX,pinview.com.tw
-- DOMAIN-SUFFIX,president.jp
-- DOMAIN-SUFFIX,slownews.com
-- DOMAIN-SUFFIX,smartnews.com
-- DOMAIN-SUFFIX,taiwantimes.com.tw
-- DOMAIN-SUFFIX,taronews.tw
-- DOMAIN-SUFFIX,thaiexaminer.com
-- DOMAIN-SUFFIX,thaipbsworld.com
-- DOMAIN-SUFFIX,thaipublica.org
-- DOMAIN-SUFFIX,tokyo-np.co.jp
-- DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp
+变化：+0 / -0
+无变化。
 
 ### SupplementAd
 变化：+0 / -0
