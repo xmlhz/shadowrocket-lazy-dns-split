@@ -8,15 +8,19 @@
 
 | 补集 | 条数 |
 |---|---:|
-| SupplementA（直连补集） | 69 |
+| SupplementA（直连补集） | 73 |
 | SupplementP（代理补集） | 122 |
 | SupplementAd（去广告补充） | 15 |
 
 ## 相对上一版
 
 ### SupplementA
-变化：+0 / -0
-无变化。
+变化：+4 / -0
+新增：
+- DOMAIN-SUFFIX,baiduyijian.com
+- DOMAIN-SUFFIX,cddyjy.com
+- DOMAIN-SUFFIX,cgsan.com
+- DOMAIN-SUFFIX,cysuo.com
 
 ### SupplementP
 变化：+0 / -0

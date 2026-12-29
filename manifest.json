@@ -13,24 +13,24 @@
       "sha256": "3eba6e7eda1aab21d9ca38f93a163d9adfbff4fd9a3e1ad0e4aef272237efa9e"
     },
     "sr_ad_only.conf": {
-      "lines": 61290,
-      "sha256": "afc2a4d3b281e56a24f2e02a60347d812077f92da582f940676e337a53f4277b"
+      "lines": 61687,
+      "sha256": "4e9268b531d6cf734921b376799660f7828072f7052185e646a00ad91f438d5c"
     }
   },
   "products": {
     "lazy-dns-ad.conf": {
-      "lines": 61655,
-      "sha256": "d6b41b76d6f197569253aaa282cdb05fc06032e75eb830b2caf9ece713e84bde"
+      "lines": 62052,
+      "sha256": "730aa913f10b7ea5dd32531d22ed36d1af666ba48a2a39699260649a04f44a28"
     },
     "lazy-dns.conf": {
       "lines": 410,
-      "sha256": "fbebce3d8a26d9a1a4d6b29edda703d91a9f39f828c4ec45686bd8e7cf6b652d"
+      "sha256": "b3f352e484ba716c039f5dfd48e205c26097f5a12b496b456b47b5ca18ceb3bf"
     }
   },
   "rules": {
     "AI.list": {
-      "lines": 307,
-      "sha256": "8124bbdd2f5065d9d58741db5981109b28e748f9f32d0f8266793445544d2cec"
+      "lines": 309,
+      "sha256": "debd4d80d71c5ec20fae9c31b0407066a00dc49f4fc57f052773195c64da5c51"
     },
     "Amazon.list": {
       "lines": 286,
@@ -49,8 +49,8 @@
       "sha256": "aa076b1fde76a6054475442aeaca1d6e18b45e387b3fb9cc86763ce6d63b34e9"
     },
     "China.list": {
-      "lines": 108485,
-      "sha256": "19b52461b4ef2fa95e428e28971f1bf57618d3ed636ab3503646a7d6a1bf0ea3"
+      "lines": 108496,
+      "sha256": "cbcb5fde4538842d4a8faef286f9447313d21a70e9659af753f18a140a4ec215"
     },
     "Disney.list": {
       "lines": 250,
@@ -73,20 +73,20 @@
       "sha256": "d0b638b5c6beeb324755ac00580dcdca84ccc129c537bea20dbe8b352680ace7"
     },
     "Game.list": {
-      "lines": 1228,
-      "sha256": "61190a422f234051b07ac7841320593d9b11713d284d38d5b4a63b607dc39259"
+      "lines": 1229,
+      "sha256": "6db720b3c960d8eb1522ef9b4ec72d20077da34df23acfe96145f7502187fda2"
     },
     "GitHub.list": {
-      "lines": 79,
-      "sha256": "3f544c3baf267923d1ee28739eb8cb79a4ba2a28b9d877510410e45e5b0af607"
+      "lines": 61,
+      "sha256": "d3865b6ab04b343fb8bfb85942e5cd27da0c0c6e076816b2db528fb57d186a21"
     },
     "Global.list": {
       "lines": 29766,
       "sha256": "5073aa8ea637bccd150a2defb98b184a15a1bd9e1e83a2527496321861b8a86c"
     },
     "Google.list": {
-      "lines": 914,
-      "sha256": "e86f9983b00f9eaa17e9595a5197de0d027fa3910484e544c4d7396343ac3675"
+      "lines": 928,
+      "sha256": "11ba6482f314380a5c2f7168e9f4d2a16f26d7c6c59660373301288198a40fbb"
     },
     "HBO.list": {
       "lines": 105,
@@ -97,8 +97,8 @@
       "sha256": "b6f36c7c23f1f9ac78b9052e3adb48aba05ddbb396841d81337651ed79ccc6e4"
     },
     "Microsoft.list": {
-      "lines": 785,
-      "sha256": "b71f50d907e9693b772c9b21460186be4c475ef7f11397a92937d08a1c3cc099"
+      "lines": 787,
+      "sha256": "3a299e02a1df0bce30a374649fbf25b8b21f3f12f84fc66e005ba50f631f9c4b"
     },
     "NetEaseMusic.list": {
       "lines": 45,
@@ -137,8 +137,8 @@
       "sha256": "a1a6a704f16ad58789a56fc1c520e681c81a14bdd1624eaa32c3a18339ec7fa9"
     },
     "SupplementA.list": {
-      "lines": 73,
-      "sha256": "f8e0ea0f96dd2821ca01cc7c44c0d279978279ac5fe05bb411e8fa4355099aa1"
+      "lines": 77,
+      "sha256": "4e6b03bd6c81f5268cd4d40a8aed7f6932cfe93caa207e16498d5ef51ea1bb5a"
     },
     "SupplementAd.list": {
       "lines": 19,
@@ -157,8 +157,8 @@
       "sha256": "d5f274ee5aa6c9d580c79d1f270350273de25629b4a0b40e792f1c83a95aaec9"
     },
     "Twitter.list": {
-      "lines": 51,
-      "sha256": "d1012a24b30187cbcc52c7b338583a324c079f24fc6f92f72a369b15abb18528"
+      "lines": 53,
+      "sha256": "629c65270b8ed841e16f9052302d2c77d2558ea7e45bf956cf231d839d958c2a"
     },
     "WeChat.list": {
       "lines": 359,
@@ -169,8 +169,8 @@
       "sha256": "83d90f1a7e88d2696c4e5e01bea3e3a944bbe57685e68d20c833da1130d0a52a"
     },
     "YouTube.list": {
-      "lines": 210,
-      "sha256": "e7d426579a084e4ca56a54f10b88bcc79808315c16075c8a85f48fcda71f5a45"
+      "lines": 225,
+      "sha256": "2291247d48b46e7a15f14d932592558157dec7c5165a818f89c3030194e18192"
     },
     "Zhihu.list": {
       "lines": 22,
