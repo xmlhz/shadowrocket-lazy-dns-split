@@ -13,24 +13,24 @@
       "sha256": "3eba6e7eda1aab21d9ca38f93a163d9adfbff4fd9a3e1ad0e4aef272237efa9e"
     },
     "sr_ad_only.conf": {
-      "lines": 61687,
-      "sha256": "4e9268b531d6cf734921b376799660f7828072f7052185e646a00ad91f438d5c"
+      "lines": 62091,
+      "sha256": "de13258bc684f693aa2e526ac804b19ea6ca28a033902de1ff6b358041da53a5"
     }
   },
   "products": {
     "lazy-dns-ad.conf": {
-      "lines": 62052,
-      "sha256": "730aa913f10b7ea5dd32531d22ed36d1af666ba48a2a39699260649a04f44a28"
+      "lines": 62456,
+      "sha256": "c7b716ddc4fe889b3201c407df0b3583bcf85dbba44b64b726efcf7eb9bbe3d8"
     },
     "lazy-dns.conf": {
       "lines": 410,
-      "sha256": "b3f352e484ba716c039f5dfd48e205c26097f5a12b496b456b47b5ca18ceb3bf"
+      "sha256": "f85191715a7fd246de9a0100bd3b04d5ab08594cb93a32a2a8d3cc0cfcf1aa96"
     }
   },
   "rules": {
     "AI.list": {
-      "lines": 309,
-      "sha256": "debd4d80d71c5ec20fae9c31b0407066a00dc49f4fc57f052773195c64da5c51"
+      "lines": 310,
+      "sha256": "39cc40d9a46d0660e16207933ad51230f1c47b921c5174a067e46731d8470ced"
     },
     "Amazon.list": {
       "lines": 286,
@@ -41,16 +41,16 @@
       "sha256": "06c9fb36e23bd020ce1a69dd12f032d7da23f4dd92ae1ded24db367499f6cb38"
     },
     "Baidu.list": {
-      "lines": 303,
-      "sha256": "525f199a391cde31e2c5642acc5233c2c234dc2c01723ffd9198c212360ba235"
+      "lines": 306,
+      "sha256": "62b28bdac304455c894dd16db6ea05478b6cb7c5856668d09aa312ea6f61bb75"
     },
     "BiliBili.list": {
       "lines": 147,
       "sha256": "aa076b1fde76a6054475442aeaca1d6e18b45e387b3fb9cc86763ce6d63b34e9"
     },
     "China.list": {
-      "lines": 108496,
-      "sha256": "cbcb5fde4538842d4a8faef286f9447313d21a70e9659af753f18a140a4ec215"
+      "lines": 108503,
+      "sha256": "95e5194e2e09d76d452ec3241f05ee36a5e6afe2f45f03d5e5bfa421cd9338e0"
     },
     "Disney.list": {
       "lines": 250,
@@ -85,20 +85,20 @@
       "sha256": "5073aa8ea637bccd150a2defb98b184a15a1bd9e1e83a2527496321861b8a86c"
     },
     "Google.list": {
-      "lines": 928,
-      "sha256": "11ba6482f314380a5c2f7168e9f4d2a16f26d7c6c59660373301288198a40fbb"
+      "lines": 929,
+      "sha256": "d8085b5518452ac875522ae7e3587c5273b9d9828b2dbbbdf59449acb6ca4cf4"
     },
     "HBO.list": {
-      "lines": 105,
-      "sha256": "4ad03485c5969c4b3c5a620015a4d441daf196b1b1b72df697aae597c7cdd4a8"
+      "lines": 107,
+      "sha256": "b806d8b96603994df1e8fe9d224643236604bc895444ef900a7bafd37a2b1ed1"
     },
     "Lan.list": {
       "lines": 146,
       "sha256": "b6f36c7c23f1f9ac78b9052e3adb48aba05ddbb396841d81337651ed79ccc6e4"
     },
     "Microsoft.list": {
-      "lines": 787,
-      "sha256": "3a299e02a1df0bce30a374649fbf25b8b21f3f12f84fc66e005ba50f631f9c4b"
+      "lines": 789,
+      "sha256": "c976ca9ba40f510b3ba37937c697607f36865c9e2df67799cb1a1e6de8bd9af3"
     },
     "NetEaseMusic.list": {
       "lines": 45,
@@ -137,8 +137,8 @@
       "sha256": "a1a6a704f16ad58789a56fc1c520e681c81a14bdd1624eaa32c3a18339ec7fa9"
     },
     "SupplementA.list": {
-      "lines": 77,
-      "sha256": "4e6b03bd6c81f5268cd4d40a8aed7f6932cfe93caa207e16498d5ef51ea1bb5a"
+      "lines": 74,
+      "sha256": "9d25dd47bae6b4f6f92b1c2eb6a82049dd70e6d92903f242512eacb9555c9e4c"
     },
     "SupplementAd.list": {
       "lines": 19,
