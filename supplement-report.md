@@ -8,21 +8,29 @@
 
 | 补集 | 条数 |
 |---|---:|
-| SupplementA（直连补集） | 70 |
+| SupplementA（直连补集） | 84 |
 | SupplementP（代理补集） | 122 |
 | SupplementAd（去广告补充） | 15 |
 
 ## 相对上一版
 
 ### SupplementA
-变化：+1 / -4
+变化：+14 / -0
 新增：
-- DOMAIN-SUFFIX,dilidili.wang
-删掉：
-- DOMAIN-SUFFIX,baiduyijian.com
-- DOMAIN-SUFFIX,cddyjy.com
-- DOMAIN-SUFFIX,cgsan.com
-- DOMAIN-SUFFIX,cysuo.com
+- DOMAIN-SUFFIX,bigdataxy.com
+- DOMAIN-SUFFIX,catarc.tech
+- DOMAIN-SUFFIX,ezijing.com
+- DOMAIN-SUFFIX,iflypix.com
+- DOMAIN-SUFFIX,kdfpy.com
+- DOMAIN-SUFFIX,kingdeect.com
+- DOMAIN-SUFFIX,kingdeepay.com
+- DOMAIN-SUFFIX,mingluji.com
+- DOMAIN-SUFFIX,spsspro.com
+- DOMAIN-SUFFIX,xfb365.com
+- DOMAIN-SUFFIX,xiaomiauto.com
+- DOMAIN-SUFFIX,xunfeihealthcare.com
+- DOMAIN-SUFFIX,yonsuite.com
+- DOMAIN-SUFFIX,yundeeiot.com
 
 ### SupplementP
 变化：+0 / -0
