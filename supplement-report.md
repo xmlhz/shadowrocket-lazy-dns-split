@@ -8,15 +8,17 @@
 
 | 补集 | 条数 |
 |---|---:|
-| SupplementA（直连补集） | 84 |
+| SupplementA（直连补集） | 72 |
 | SupplementP（代理补集） | 122 |
 | SupplementAd（去广告补充） | 15 |
 
 ## 相对上一版
 
 ### SupplementA
-变化：+14 / -0
+变化：+1 / -13
 新增：
+- DOMAIN-SUFFIX,wanhuahengxin.com
+删掉：
 - DOMAIN-SUFFIX,bigdataxy.com
 - DOMAIN-SUFFIX,catarc.tech
 - DOMAIN-SUFFIX,ezijing.com
@@ -27,7 +29,6 @@
 - DOMAIN-SUFFIX,mingluji.com
 - DOMAIN-SUFFIX,spsspro.com
 - DOMAIN-SUFFIX,xfb365.com
-- DOMAIN-SUFFIX,xiaomiauto.com
 - DOMAIN-SUFFIX,xunfeihealthcare.com
 - DOMAIN-SUFFIX,yonsuite.com
 - DOMAIN-SUFFIX,yundeeiot.com
