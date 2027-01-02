@@ -13,14 +13,14 @@
       "sha256": "3eba6e7eda1aab21d9ca38f93a163d9adfbff4fd9a3e1ad0e4aef272237efa9e"
     },
     "sr_ad_only.conf": {
-      "lines": 62867,
-      "sha256": "1eacd4d122c7c10805e68e6aa4896b59f9ba15f32c9b5f79119ec8c474cb5b8e"
+      "lines": 63236,
+      "sha256": "eea78a8842228c71b31017aee27a97c1102bf9ba4905edb2ffb24c5f6d44856a"
     }
   },
   "products": {
     "lazy-dns-ad.conf": {
-      "lines": 63232,
-      "sha256": "497128552b11e96b4dac69e75f1370e5b653b3ee4873e05011c7a044ebb79faa"
+      "lines": 63601,
+      "sha256": "791e27d16523de4d62efd30c90d955e288cb4dc392736c55bb9648af528ef459"
     },
     "lazy-dns.conf": {
       "lines": 410,
@@ -34,7 +34,7 @@
     },
     "Amazon.list": {
       "lines": 286,
-      "sha256": "129bf15f7e8633d7e84b881f7845051c2b5a4e89392b24152fb661ebf22d83de"
+      "sha256": "a02f1dd745e6fa66305ca46686a6b3205e420c8ef17650fe2401f05e58f7141b"
     },
     "Apple.list": {
       "lines": 1634,
@@ -49,8 +49,8 @@
       "sha256": "aa076b1fde76a6054475442aeaca1d6e18b45e387b3fb9cc86763ce6d63b34e9"
     },
     "China.list": {
-      "lines": 108516,
-      "sha256": "1fe48f043114c5e8abdb2d00d6ec8fa07133a2d6fc0645e714fea43e5ae443eb"
+      "lines": 108550,
+      "sha256": "a399ea55f618a200291ec7fca56981d3ac793f06425b1cc0a496d342116aae22"
     },
     "Disney.list": {
       "lines": 250,
@@ -70,11 +70,11 @@
     },
     "Facebook.list": {
       "lines": 599,
-      "sha256": "d0b638b5c6beeb324755ac00580dcdca84ccc129c537bea20dbe8b352680ace7"
+      "sha256": "167bbdf8cc3a0b98485e19cbf9038882858a7f1da06f54366633cf99c8f99a97"
     },
     "Game.list": {
       "lines": 1232,
-      "sha256": "0a91f7f9d4e33d3df5bda8a8bbb054f1fd0c90156a4adc873f24a0ae57e47214"
+      "sha256": "670c278aa8d56ded422dce51935cbe10ea33095e7991590b3ab3b6b36acef7be"
     },
     "GitHub.list": {
       "lines": 61,
@@ -106,7 +106,7 @@
     },
     "Netflix.list": {
       "lines": 1180,
-      "sha256": "76934cf20caacd1b5fd6519e728050da83a4624371d06592362cc832dca0fcb5"
+      "sha256": "15c53ab3a58d39b1a2eab4121c8121a1ba06af801246b3b93d184f264f86724e"
     },
     "Nintendo.list": {
       "lines": 142,

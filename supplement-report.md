@@ -15,23 +15,8 @@
 ## 相对上一版
 
 ### SupplementA
-变化：+1 / -13
-新增：
-- DOMAIN-SUFFIX,wanhuahengxin.com
-删掉：
-- DOMAIN-SUFFIX,bigdataxy.com
-- DOMAIN-SUFFIX,catarc.tech
-- DOMAIN-SUFFIX,ezijing.com
-- DOMAIN-SUFFIX,iflypix.com
-- DOMAIN-SUFFIX,kdfpy.com
-- DOMAIN-SUFFIX,kingdeect.com
-- DOMAIN-SUFFIX,kingdeepay.com
-- DOMAIN-SUFFIX,mingluji.com
-- DOMAIN-SUFFIX,spsspro.com
-- DOMAIN-SUFFIX,xfb365.com
-- DOMAIN-SUFFIX,xunfeihealthcare.com
-- DOMAIN-SUFFIX,yonsuite.com
-- DOMAIN-SUFFIX,yundeeiot.com
+变化：+0 / -0
+无变化。
 
 ### SupplementP
 变化：+0 / -0
